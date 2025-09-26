@@ -1,0 +1,36 @@
+Issue Id,Summary,Description,Issue Type,Epic Name,Epic Link (Issue Id),Labels
+E1,Developer Environment Setup,All tasks required to prepare local dev tooling for Android/iOS + Docker.,Epic,Developer Environment Setup,,homeswap
+E2,Backend API (FastAPI + Postgres),"Build the core backend API, DB schema, and containerized stack.",Epic,Backend API (FastAPI + Postgres),,homeswap
+E3,Matching & Swaps,"Mutual two-way matching, swap lifecycle, and messaging.",Epic,Matching & Swaps,,homeswap
+E4,Payments & Agreements,Stripe deposits and agreement PDF generation.,Epic,Payments & Agreements,,homeswap
+E5,Flutter Client,Flutter app to consume the API and deliver core user flows.,Epic,Flutter Client,,homeswap
+E6,QA & Pilot Launch,"Seeding, testing, deployment, and closed pilot.",Epic,QA & Pilot Launch,,homeswap
+HS1,"Install Git, Python 3.11+, and Docker Desktop","Set up the base developer environment by installing Git for version control, Python 3.11+ for backend, and Docker Desktop for container management.",Task,,E1,homeswap
+HS2,Update WSL2 and verify Docker works,"Update Windows Subsystem for Linux (WSL2) to the latest version, then confirm Docker Desktop can run containers with `docker run hello-world`.",Task,,E1,homeswap
+HS3,Install Flutter SDK + Android Studio + emulator setup,"Install the Flutter SDK, set up Android Studio with Android SDK and an emulator device to run the mobile app.",Task,,E1,homeswap
+HS4,Install Xcode + iOS Simulator (Mac only),"On macOS, install Xcode and the iOS Simulator to test and run the Flutter app on iOS devices.",Task,,E1,homeswap
+HS5,Run flutter doctor and resolve issues,"Execute `flutter doctor` and ensure all dependencies are installed and configured properly, fixing any warnings/errors.",Task,,E1,homeswap
+HS6,Set up FastAPI project scaffold,Initialize a FastAPI project structure with basic dependencies and app entrypoint.,Story,,E2,homeswap
+HS7,Integrate SQLAlchemy models,"Create SQLAlchemy models for users, properties, and availability tables.",Story,,E2,homeswap
+HS8,Add Alembic migrations for DB schema,Configure Alembic and create initial migration scripts to manage the database schema.,Story,,E2,homeswap
+HS9,Configure Docker Compose,"Set up Docker Compose to run API, Postgres, and pgAdmin services together.",Story,,E2,homeswap
+HS10,Implement CRUD endpoints for properties & availability,"Develop FastAPI routes to create, read, update, and delete properties and availability ranges.",Story,,E2,homeswap
+HS11,Add JWT auth dependency stub,Implement a simple JWT-based authentication dependency to secure endpoints.,Story,,E2,homeswap
+HS12,Implement two-way matching endpoint,Develop an endpoint that finds mutual matches between users��� desired destinations and available properties with overlapping ,Story,,E3,homeswap
+HS13,Create swap proposal endpoint,Allow a user to propose a swap based on a matching property/date combination.,Story,,E3,homeswap
+HS14,Add swap lifecycle actions,"Add endpoints to agree, cancel, or complete swaps to handle their lifecycle.",Story,,E3,homeswap
+HS15,Implement messaging under swap,Provide an endpoint to exchange messages between users tied to a swap.,Story,,E3,homeswap
+HS16,Integrate Stripe for deposit holds,Integrate Stripe SDK to create PaymentIntents and hold deposits in test mode.,Story,,E4,homeswap
+HS17,Add endpoint to release deposits,Provide an endpoint to release or capture held deposits when swaps complete or cancel.,Story,,E4,homeswap
+HS18,Generate swap agreement PDF stub,Implement PDF generation for a simple swap agreement and attach to swap record.,Story,,E4,homeswap
+HS19,Set up Flutter starter app,"Initialize a Flutter app with pubspec, project structure, and entry screen.",Story,,E5,homeswap
+HS20,Implement property list + detail view,Create Flutter UI to fetch and display property list and property details from API.,Story,,E5,homeswap
+HS21,Add create property form,Build a Flutter form to allow users to create a property via API.,Story,,E5,homeswap
+HS22,Add availability management screen,Create a Flutter screen to add and view availability ranges for a property.,Story,,E5,homeswap
+HS23,Connect JWT auth flow,Add ability to paste/enter JWT tokens in Flutter app and send them with API requests.,Story,,E5,homeswap
+HS24,Show match results + allow swap proposal,Implement UI to show match results and initiate a swap proposal.,Story,,E5,homeswap
+HS25,Implement swap chat UI,Add Flutter screen for sending and viewing messages tied to a swap.,Story,,E5,homeswap
+HS26,Add seed script for demo properties,Write a script to insert demo properties into the DB for quick testing.,Story,,E6,homeswap
+HS27,Test end-to-end happy path,Perform manual and automated tests for the full flow: create property ��� match ��� swap ��� dep,Story,,E6,homeswap
+HS28,Deploy backend to cloud,Deploy the FastAPI backend and Postgres DB to a cloud provider (Heroku/DigitalOcean/AWS).,Story,,E6,homeswap
+HS29,Closed pilot test with 5���10,Run a limited pilot with selected users to gather feedback and validate the product.,Story,,E6,homeswap

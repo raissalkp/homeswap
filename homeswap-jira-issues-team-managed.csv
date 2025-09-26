@@ -1,0 +1,30 @@
+Summary,Description,Issue Type,Parent (replace with Epic Key),Epic Name (for reference)
+"Install Git, Python 3.11+, and Docker Desktop","Set up the base developer environment by installing Git for version control, Python 3.11+ for backend, and Docker Desktop for container management.",Task,<EPIC_KEY_DEV_ENV>,Developer Environment Setup
+Update WSL2 and verify Docker works,"Update Windows Subsystem for Linux (WSL2) to the latest version, then confirm Docker Desktop can run containers with `docker run hello-world`.",Task,<EPIC_KEY_DEV_ENV>,Developer Environment Setup
+Install Flutter SDK + Android Studio + emulator setup,"Install the Flutter SDK, set up Android Studio with Android SDK and an emulator device to run the mobile app.",Task,<EPIC_KEY_DEV_ENV>,Developer Environment Setup
+Install Xcode + iOS Simulator (Mac only),"On macOS, install Xcode and the iOS Simulator to test and run the Flutter app on iOS devices.",Task,<EPIC_KEY_DEV_ENV>,Developer Environment Setup
+Run flutter doctor and resolve issues,"Execute `flutter doctor` and ensure all dependencies are installed and configured properly, fixing any warnings/errors.",Task,<EPIC_KEY_DEV_ENV>,Developer Environment Setup
+Set up FastAPI project scaffold,Initialize a FastAPI project structure with basic dependencies and app entrypoint.,Story,<EPIC_KEY_BACKEND>,Backend API (FastAPI + Postgres)
+Integrate SQLAlchemy models,"Create SQLAlchemy models for users, properties, and availability tables.",Story,<EPIC_KEY_BACKEND>,Backend API (FastAPI + Postgres)
+Add Alembic migrations for DB schema,Configure Alembic and create initial migration scripts to manage the database schema.,Story,<EPIC_KEY_BACKEND>,Backend API (FastAPI + Postgres)
+Configure Docker Compose,"Set up Docker Compose to run API, Postgres, and pgAdmin services together.",Story,<EPIC_KEY_BACKEND>,Backend API (FastAPI + Postgres)
+Implement CRUD endpoints for properties & availability,"Develop FastAPI routes to create, read, update, and delete properties and availability ranges.",Story,<EPIC_KEY_BACKEND>,Backend API (FastAPI + Postgres)
+Add JWT auth dependency stub,Implement a simple JWT-based authentication dependency to secure endpoints.,Story,<EPIC_KEY_BACKEND>,Backend API (FastAPI + Postgres)
+Implement two-way matching endpoint,Develop an endpoint that finds mutual matches between users’ desired destinations and available properties with overlapping dates.,Story,<EPIC_KEY_MATCHING>,Matching & Swaps
+Create swap proposal endpoint,Allow a user to propose a swap based on a matching property/date combination.,Story,<EPIC_KEY_MATCHING>,Matching & Swaps
+Add swap lifecycle actions,"Add endpoints to agree, cancel, or complete swaps to handle their lifecycle.",Story,<EPIC_KEY_MATCHING>,Matching & Swaps
+Implement messaging under swap,Provide an endpoint to exchange messages between users tied to a swap.,Story,<EPIC_KEY_MATCHING>,Matching & Swaps
+Integrate Stripe for deposit holds,Integrate Stripe SDK to create PaymentIntents and hold deposits in test mode.,Story,<EPIC_KEY_PAYMENTS>,Payments & Agreements
+Add endpoint to release deposits,Provide an endpoint to release or capture held deposits when swaps complete or cancel.,Story,<EPIC_KEY_PAYMENTS>,Payments & Agreements
+Generate swap agreement PDF stub,Implement PDF generation for a simple swap agreement and attach to swap record.,Story,<EPIC_KEY_PAYMENTS>,Payments & Agreements
+Set up Flutter starter app,"Initialize a Flutter app with pubspec, project structure, and entry screen.",Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Implement property list + detail view,Create Flutter UI to fetch and display property list and property details from API.,Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Add create property form,Build a Flutter form to allow users to create a property via API.,Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Add availability management screen,Create a Flutter screen to add and view availability ranges for a property.,Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Connect JWT auth flow,Add ability to paste/enter JWT tokens in Flutter app and send them with API requests.,Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Show match results + allow swap proposal,Implement UI to show match results and initiate a swap proposal.,Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Implement swap chat UI,Add Flutter screen for sending and viewing messages tied to a swap.,Story,<EPIC_KEY_FLUTTER>,Flutter Client
+Add seed script for demo properties,Write a script to insert demo properties into the DB for quick testing.,Story,<EPIC_KEY_QA_PILOT>,QA & Pilot Launch
+Test end-to-end happy path,Perform manual and automated tests for the full flow: create property → match → swap → deposit → complete.,Story,<EPIC_KEY_QA_PILOT>,QA & Pilot Launch
+Deploy backend to cloud,Deploy the FastAPI backend and Postgres DB to a cloud provider (Heroku/DigitalOcean/AWS).,Story,<EPIC_KEY_QA_PILOT>,QA & Pilot Launch
+Closed pilot test with 5–10 users,Run a limited pilot with selected users to gather feedback and validate the product.,Story,<EPIC_KEY_QA_PILOT>,QA & Pilot Launch

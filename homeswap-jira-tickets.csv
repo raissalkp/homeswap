@@ -1,0 +1,30 @@
+Issue Key,Summary,Description
+HS-1,"Install Git, Python 3.11+, and Docker Desktop","Set up the base developer environment by installing Git for version control, Python 3.11+ for backend, and Docker Desktop for container management."
+HS-2,Update WSL2 and verify Docker works,"Update Windows Subsystem for Linux (WSL2) to the latest version, then confirm Docker Desktop can run containers with `docker run hello-world`."
+HS-3,Install Flutter SDK + Android Studio + emulator setup,"Install the Flutter SDK, set up Android Studio with Android SDK and an emulator device to run the mobile app."
+HS-4,Install Xcode + iOS Simulator (Mac only),"On macOS, install Xcode and the iOS Simulator to test and run the Flutter app on iOS devices."
+HS-5,Run flutter doctor and resolve issues,"Execute `flutter doctor` and ensure all dependencies are installed and configured properly, fixing any warnings/errors."
+HS-10,Set up FastAPI project scaffold,Initialize a FastAPI project structure with basic dependencies and app entrypoint.
+HS-11,Integrate SQLAlchemy models,"Create SQLAlchemy models for users, properties, and availability tables."
+HS-12,Add Alembic migrations for DB schema,Configure Alembic and create initial migration scripts to manage the database schema.
+HS-13,Configure Docker Compose,"Set up Docker Compose to run API, Postgres, and pgAdmin services together."
+HS-14,Implement CRUD endpoints for properties & availability,"Develop FastAPI routes to create, read, update, and delete properties and availability ranges."
+HS-15,Add JWT auth dependency stub,Implement a simple JWT-based authentication dependency to secure endpoints.
+HS-20,Implement two-way matching endpoint,Develop an endpoint that finds mutual matches between users’ desired destinations and available properties with overlapping dates.
+HS-21,Create swap proposal endpoint,Allow a user to propose a swap based on a matching property/date combination.
+HS-22,Add swap lifecycle actions,"Add endpoints to agree, cancel, or complete swaps to handle their lifecycle."
+HS-23,Implement messaging under swap,Provide an endpoint to exchange messages between users tied to a swap.
+HS-30,Integrate Stripe for deposit holds,Integrate Stripe SDK to create PaymentIntents and hold deposits in test mode.
+HS-31,Add endpoint to release deposits,Provide an endpoint to release or capture held deposits when swaps complete or cancel.
+HS-32,Generate swap agreement PDF stub,Implement PDF generation for a simple swap agreement and attach to swap record.
+HS-40,Set up Flutter starter app,"Initialize a Flutter app with pubspec, project structure, and entry screen."
+HS-41,Implement property list + detail view,Create Flutter UI to fetch and display property list and property details from API.
+HS-42,Add create property form,Build a Flutter form to allow users to create a property via API.
+HS-43,Add availability management screen,Create a Flutter screen to add and view availability ranges for a property.
+HS-44,Connect JWT auth flow,Add ability to paste/enter JWT tokens in Flutter app and send them with API requests.
+HS-45,Show match results + allow swap proposal,Implement UI to show match results and initiate a swap proposal.
+HS-46,Implement swap chat UI,Add Flutter screen for sending and viewing messages tied to a swap.
+HS-50,Add seed script for demo properties,Write a script to insert demo properties into the DB for quick testing.
+HS-51,Test end-to-end happy path,Perform manual and automated tests for the full flow: create property → match → swap → deposit → complete.
+HS-52,Deploy backend to cloud,Deploy the FastAPI backend and Postgres DB to a cloud provider (Heroku/DigitalOcean/AWS).
+HS-53,Closed pilot test with 5–10 users,Run a limited pilot with selected users to gather feedback and validate the product.

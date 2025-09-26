@@ -1,0 +1,7 @@
+Summary,Description,Issue Type,Epic Name
+Developer Environment Setup,All tasks required to prepare local dev tooling for Android/iOS + Docker.,Epic,Developer Environment Setup
+Backend API (FastAPI + Postgres),"Build the core backend API, DB schema, and containerized stack.",Epic,Backend API (FastAPI + Postgres)
+Matching & Swaps,"Mutual two-way matching, swap lifecycle, and messaging.",Epic,Matching & Swaps
+Payments & Agreements,Stripe deposits and agreement PDF generation.,Epic,Payments & Agreements
+Flutter Client,Flutter app to consume the API and deliver core user flows.,Epic,Flutter Client
+QA & Pilot Launch,"Seeding, testing, deployment, and closed pilot.",Epic,QA & Pilot Launch
